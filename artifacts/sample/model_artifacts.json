@@ -1,0 +1,58 @@
+{
+  "description": "Compact audited artifacts extracted from the project run logs. Full factor libraries and model caches are not included in the public repo.",
+  "models": [
+    {
+      "model_id": "qwen35-122b-a10b",
+      "model": "Qwen3.5-122B-A10B",
+      "status": "success",
+      "library_valid": true,
+      "library_records": 18,
+      "usable_factors": 10,
+      "ic": 0.04442312309285112,
+      "rank_ic": 0.04347146689142222,
+      "ir": 0.8600506802314699,
+      "failure_stage": "",
+      "source": "Yale artifact audit: all_factors_library_qwen35_122b_a10b and matching backtest metrics"
+    },
+    {
+      "model_id": "llama3-70b",
+      "model": "Llama 3.3-70B",
+      "status": "success",
+      "library_valid": true,
+      "library_records": 12,
+      "usable_factors": 5,
+      "ic": 0.03789208448027574,
+      "rank_ic": 0.03662345082700427,
+      "ir": 0.4985594741328772,
+      "failure_stage": "",
+      "source": "Yale artifact audit: all_factors_library_llama3_70b and matching backtest metrics"
+    },
+    {
+      "model_id": "qwen35-35b-a3b",
+      "model": "Qwen3.5-35B-A3B",
+      "status": "failure",
+      "library_valid": false,
+      "library_records": null,
+      "usable_factors": null,
+      "ic": null,
+      "rank_ic": null,
+      "ir": null,
+      "failure_stage": "JSON/schema",
+      "source": "Local/small-model failure-mode audit"
+    },
+    {
+      "model_id": "gemma4-26b-a4b-it",
+      "model": "Gemma 4-26B-A4B-IT",
+      "status": "failure",
+      "library_valid": false,
+      "library_records": null,
+      "usable_factors": null,
+      "ic": null,
+      "rank_ic": null,
+      "ir": null,
+      "failure_stage": "JSON/schema",
+      "source": "Local/small-model failure-mode audit"
+    }
+  ]
+}
+

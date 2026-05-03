@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantaalpha-scale-eval"
+version = "0.1.0"
+description = "Reproduction-plus evaluation harness for model-scale QuantaAlpha experiments."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Guyue Luo"},
+  {name = "Xinyu Wang"},
+]
+dependencies = []
+
+[project.scripts]
+qa-scale = "quantaalpha_scale_eval.cli:main"
+
+[tool.setuptools]
+packages = ["quantaalpha_scale_eval"]
+

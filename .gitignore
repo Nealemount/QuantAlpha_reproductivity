@@ -1,0 +1,13 @@
+outputs/
+external/QuantaAlpha/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.h5
+*.pkl
+*.parquet
+*.zip
+models/
+runtime/
+cache/
+
